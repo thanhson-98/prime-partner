@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/career", "destination": "/career/", "permanent": true }
+  ]
+}
